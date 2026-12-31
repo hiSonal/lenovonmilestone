@@ -3,70 +3,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Services</title>
+  <title>Frame &amp; Light Photography</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <h1>Our Services</h1>
-    <nav class="site-nav">
-      <a href="#services">Services</a>
-      <a href="#featured">Featured</a>
-      <a href="#contact">Contact</a>
+  <header class="topbar">
+    <a href="#top" class="brand">Frame &amp; Light</a>
+    <nav class="nav-links">
+      <a href="#spotlight">Spotlight</a>
+      <a href="#packages">Packages</a>
+      <a href="#book">Book a Shoot</a>
     </nav>
   </header>
 
-  <main>
-    <section id="services" class="services-section">
-      <div class="card-container">
-        <article class="card">
-          <h2>Web Design</h2>
-          <p>We create modern and responsive designs.</p>
-          <button type="button">Read More</button>
-        </article>
-        <article class="card">
-          <h2>Development</h2>
-          <p>We build fast and secure applications.</p>
-          <button type="button">Read More</button>
-        </article>
-        <article class="card">
-          <h2>SEO</h2>
-          <p>We improve your website ranking.</p>
-          <button type="button">Read More</button>
-        </article>
-        <article class="card">
-          <h2>Marketing</h2>
-          <p>We grow your business online.</p>
-          <button type="button">Read More</button>
-        </article>
-      </div>
-    </section>
-
-    <section id="featured" class="featured-section">
-      <div class="feature-card">
-        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Laptop with code on screen">
-        <div class="card-content">
-          <h2>Responsive Card</h2>
-          <p>This card combines semantic HTML, the CSS box model, Flexbox alignment, and an undistorted cover image.</p>
-          <button type="button">Explore</button>
+  <main id="top">
+    <section id="spotlight" class="spotlight-wrap">
+      <article class="spotlight-card">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800" alt="Mirrorless camera resting on a wooden table">
+        <div class="spotlight-body">
+          <h1>Golden Hour Sessions</h1>
+          <p>Natural-light portrait and street photography shot on location. Each booking includes color-graded digital prints and a private gallery link.</p>
+          <a href="#book" class="cta-link">Reserve a Date</a>
         </div>
+      </article>
+    </section>
+
+    <section id="packages" class="packages-section">
+      <h2>Shoot Packages</h2>
+      <div class="package-grid">
+        <article class="package-tile">
+          <h3>Portraits</h3>
+          <p>One-hour solo or couple session with 20 edited photos.</p>
+          <span class="price">$120</span>
+        </article>
+        <article class="package-tile">
+          <h3>Events</h3>
+          <p>Coverage for birthdays, workshops, and small gatherings.</p>
+          <span class="price">$280</span>
+        </article>
+        <article class="package-tile">
+          <h3>Products</h3>
+          <p>Clean studio frames built for online stores and menus.</p>
+          <span class="price">$190</span>
+        </article>
+        <article class="package-tile">
+          <h3>Architecture</h3>
+          <p>Wide interior and exterior shots for homes and cafes.</p>
+          <span class="price">$240</span>
+        </article>
       </div>
     </section>
 
-    <section id="contact" class="contact-section">
-      <h2>Get in Touch</h2>
-      <form class="contact-form">
-        <label for="name">Name</label>
-        <input id="name" type="text" name="name" required>
-        <label for="email">Email</label>
-        <input id="email" type="email" name="email" required>
-        <button type="submit">Submit</button>
+    <section id="book" class="booking-section">
+      <h2>Request a Booking</h2>
+      <form class="booking-form">
+        <label for="client-name">Full Name</label>
+        <input id="client-name" type="text" name="clientName" placeholder="Aarav Mehta" required>
+
+        <label for="client-email">Email Address</label>
+        <input id="client-email" type="email" name="clientEmail" placeholder="you@example.com" required>
+
+        <label for="shoot-date">Preferred Date</label>
+        <input id="shoot-date" type="date" name="shootDate" required>
+
+        <button type="submit">Send Request</button>
       </form>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>Milestone 1: Web Development Foundations</p>
+  <footer class="bottombar">
+    <p>Frame &amp; Light &middot; Milestone 1: Web Development Foundations</p>
   </footer>
 </body>
 </html>
